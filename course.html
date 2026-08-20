@@ -3,49 +3,139 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Course | Chui FX Academy</title>
+  <title>Course Dashboard | Chui FX Academy</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="nav">
-    <a class="logo" href="index.html">CHUI<span>FX</span></a>
-    <nav><a href="index.html">Home</a><a href="index.html#courses">Courses</a></nav>
-    <a class="btn small" href="index.html#courses">← Courses</a>
-  </header>
+<header class="nav">
+  <a class="logo" href="index.html">CHUI<span>FX</span></a>
+  <nav><a href="index.html">Home</a><a href="index.html#courses">Courses</a></nav>
+  <a class="btn small" href="index.html#courses">← Courses</a>
+</header>
 
-  <main class="course-page">
-    <section class="course-hero">
-      <p class="eyebrow">TECHNICAL ANALYSIS</p>
+<main class="dashboard">
+  <section class="course-top">
+    <div>
+      <p class="eyebrow">CHUI FX ACADEMY • COURSE</p>
       <h1>Technical Analysis Masterclass</h1>
-      <p class="lead">Mfano wa course page. Hapa utaweka video zako, notes na lessons.</p>
-    </section>
+      <p class="muted">Jifunze market structure, support & resistance, price action na risk management.</p>
+    </div>
+    <div class="progress-card">
+      <div class="progress-head"><span>Course Progress</span><b id="progressText">0%</b></div>
+      <div class="progress"><i id="progressBar"></i></div>
+      <small id="lessonCount">0 / 8 lessons completed</small>
+    </div>
+  </section>
 
-    <section class="lessons">
-      <div class="lesson-list">
-        <h2>Course Lessons</h2>
-        <a class="lesson active" href="#">
-          <span>01</span><div><b>Introduction to Trading</b><small>Video • 12 min</small></div><em>▶</em>
-        </a>
-        <a class="lesson" href="#"><span>02</span><div><b>Understanding Market Structure</b><small>Video • 18 min</small></div><em>🔒</em></a>
-        <a class="lesson" href="#"><span>03</span><div><b>Support & Resistance</b><small>Video • 22 min</small></div><em>🔒</em></a>
-        <a class="lesson" href="#"><span>04</span><div><b>Risk Management</b><small>Video • 16 min</small></div><em>🔒</em></a>
+  <section class="learning-layout">
+    <aside class="sidebar">
+      <div class="side-title"><h2>Course Content</h2><span id="sideProgress">0%</span></div>
+
+      <div class="module">
+        <div class="module-title"><span>MODULE 01</span><b>Foundation</b></div>
+        <button class="lesson active" data-index="0"><span>01</span><div>Introduction to Trading<small>12 min</small></div><em>▶</em></button>
+        <button class="lesson" data-index="1"><span>02</span><div>Understanding Charts<small>15 min</small></div><em>○</em></button>
       </div>
 
-      <div class="video-box">
-        <div class="video-placeholder">
+      <div class="module">
+        <div class="module-title"><span>MODULE 02</span><b>Market Structure</b></div>
+        <button class="lesson" data-index="2"><span>03</span><div>Market Structure<small>18 min</small></div><em>○</em></button>
+        <button class="lesson" data-index="3"><span>04</span><div>Support & Resistance<small>22 min</small></div><em>○</em></button>
+      </div>
+
+      <div class="module">
+        <div class="module-title"><span>MODULE 03</span><b>Execution</b></div>
+        <button class="lesson" data-index="4"><span>05</span><div>Price Action<small>20 min</small></div><em>○</em></button>
+        <button class="lesson" data-index="5"><span>06</span><div>Entry Models<small>24 min</small></div><em>○</em></button>
+      </div>
+
+      <div class="module">
+        <div class="module-title"><span>MODULE 04</span><b>Risk & Psychology</b></div>
+        <button class="lesson" data-index="6"><span>07</span><div>Risk Management<small>16 min</small></div><em>○</em></button>
+        <button class="lesson" data-index="7"><span>08</span><div>Trading Psychology<small>19 min</small></div><em>○</em></button>
+      </div>
+    </aside>
+
+    <section class="lesson-area">
+      <div class="video">
+        <div class="video-screen">
           <div class="play">▶</div>
-          <p>Weka video yako hapa</p>
-          <small>Badilisha sehemu hii kwa YouTube/Vimeo embed au video player utakayotumia.</small>
+          <strong id="videoTitle">Introduction to Trading</strong>
+          <small id="videoNote">Hapa ndipo utaweka video yako.</small>
         </div>
-        <h2>01 — Introduction to Trading</h2>
-        <p>Hii ni sample lesson. Ukishaanza kupakia content yako, unaweza kubadilisha title, maelezo na video link.</p>
+      </div>
+
+      <div class="lesson-info">
+        <div>
+          <p class="eyebrow" id="lessonNumber">LESSON 01</p>
+          <h2 id="lessonTitle">Introduction to Trading</h2>
+          <p id="lessonDescription">Utangulizi wa trading, markets na namna ya kuanza kujenga trading framework yako.</p>
+        </div>
+        <button class="complete" id="completeBtn">✓ Mark as Complete</button>
+      </div>
+
+      <div class="navigation">
+        <button class="nav-btn" id="prevBtn">← Previous</button>
+        <button class="nav-btn primary" id="nextBtn">Next Lesson →</button>
+      </div>
+
+      <div class="notes">
+        <h3>Lesson Notes</h3>
+        <p id="notesText">Andika notes zako hapa. Sehemu hii baadaye inaweza kuunganishwa na PDF notes au downloadable resources.</p>
       </div>
     </section>
-  </main>
+  </section>
+</main>
 
-  <footer>
-    <div class="logo">CHUI<span>FX</span></div>
-    <p>© 2026 Chui FX Academy.</p>
-  </footer>
+<footer>
+  <div class="logo">CHUI<span>FX</span></div>
+  <p>© 2026 Chui FX Academy • Educational content only.</p>
+</footer>
+
+<script>
+const lessons = [
+  ["Introduction to Trading","12 min","Utangulizi wa trading, markets na namna ya kuanza kujenga trading framework yako.","Lesson 01 notes: trading basics, terminology na goals."],
+  ["Understanding Charts","15 min","Jifunze candles, timeframes na namna ya kusoma chart kwa msingi.","Lesson 02 notes: candles, timeframes na chart navigation."],
+  ["Market Structure","18 min","Tambua highs, lows, trends na mabadiliko ya market structure.","Lesson 03 notes: HH, HL, LH, LL na structure shifts."],
+  ["Support & Resistance","22 min","Elewa maeneo muhimu ambayo price inaweza ku-react.","Lesson 04 notes: zones, confirmations na invalidation."],
+  ["Price Action","20 min","Jifunze kusoma movement ya price bila kutegemea indicators nyingi.","Lesson 05 notes: momentum, rejection na confirmation."],
+  ["Entry Models","24 min","Jenga entry model yenye rules wazi kabla ya kuingia trade.","Lesson 06 notes: setup, trigger, stop loss na target."],
+  ["Risk Management","16 min","Linda account yako kwa position sizing na risk-to-reward.","Lesson 07 notes: risk per trade, R:R na consistency."],
+  ["Trading Psychology","19 min","Jenga discipline na mfumo wa kufanya maamuzi bila emotional trading.","Lesson 08 notes: patience, discipline na trading journal."]
+];
+
+let current=0;
+let completed=JSON.parse(localStorage.getItem("chuiFxCompleted")||"[]");
+
+const $=id=>document.getElementById(id);
+function render(){
+  const l=lessons[current];
+  $("lessonNumber").textContent=`LESSON ${String(current+1).padStart(2,"0")}`;
+  $("lessonTitle").textContent=l[0];
+  $("videoTitle").textContent=l[0];
+  $("videoNote").textContent=`Video • ${l[1]} • Weka video yako hapa`;
+  $("lessonDescription").textContent=l[2];
+  $("notesText").textContent=l[3];
+  $("completeBtn").textContent=completed.includes(current)?"✓ Completed":"✓ Mark as Complete";
+  document.querySelectorAll(".lesson").forEach((el,i)=>{
+    el.classList.toggle("active",i===current);
+    el.classList.toggle("done",completed.includes(i));
+    el.querySelector("em").textContent=completed.includes(i)?"✓":(i===current?"▶":"○");
+  });
+  const pct=Math.round(completed.length/lessons.length*100);
+  $("progressBar").style.width=pct+"%";
+  $("progressText").textContent=pct+"%";
+  $("sideProgress").textContent=pct+"%";
+  $("lessonCount").textContent=`${completed.length} / ${lessons.length} lessons completed`;
+  $("prevBtn").disabled=current===0;
+  $("nextBtn").disabled=current===lessons.length-1;
+}
+function save(){localStorage.setItem("chuiFxCompleted",JSON.stringify(completed));render();}
+document.querySelectorAll(".lesson").forEach(el=>el.addEventListener("click",()=>{current=Number(el.dataset.index);render();}));
+$("completeBtn").onclick=()=>{if(!completed.includes(current))completed.push(current);save();};
+$("prevBtn").onclick=()=>{if(current>0){current--;render();}};
+$("nextBtn").onclick=()=>{if(current<lessons.length-1){current++;render();}};
+render();
+</script>
 </body>
 </html>
